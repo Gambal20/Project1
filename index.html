@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Мини-Фактория</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="panel">
+      <h1>Мини-Фактория</h1>
+      <p class="subtitle">Строй заводы, добывай руду и запускай автоматизацию.</p>
+
+      <section class="stats">
+        <h2>Склад</h2>
+        <div class="stat-grid">
+          <div><span>Железная руда</span><strong id="ore-count">0</strong></div>
+          <div><span>Железные плиты</span><strong id="plate-count">0</strong></div>
+          <div><span>Шестерни</span><strong id="gear-count">0</strong></div>
+        </div>
+      </section>
+
+      <section class="build">
+        <h2>Строительство</h2>
+        <button class="build-btn" data-build="miner">Буровой станок (5 руды)</button>
+        <button class="build-btn" data-build="furnace">Плавильня (5 руды)</button>
+        <button class="build-btn" data-build="assembler">Сборщик (4 плиты)</button>
+        <button class="build-btn" data-build="erase">Снести</button>
+      </section>
+
+      <section class="info">
+        <h2>Как играть</h2>
+        <ul>
+          <li>Выберите постройку и кликайте по клеткам карты.</li>
+          <li>Буровые станки можно ставить только на руду.</li>
+          <li>Плавильни перерабатывают 2 руды в 1 плиту.</li>
+          <li>Сборщики создают шестерни из 2 плит.</li>
+        </ul>
+      </section>
+    </aside>
+
+    <main class="game">
+      <div class="legend">
+        <span class="legend-item ore">Руда</span>
+        <span class="legend-item miner">Буровой</span>
+        <span class="legend-item furnace">Плавильня</span>
+        <span class="legend-item assembler">Сборщик</span>
+      </div>
+      <canvas id="game-canvas" width="480" height="480" aria-label="Игровая карта"></canvas>
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
